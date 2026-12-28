@@ -21,7 +21,7 @@ GEM
       rexml
     diff-lcs (1.6.2)
     ffi (1.17.4-java)
-    hashdiff (2.0.0)
+    hashdiff (2.0.1)
     io-console (0.9.4)
     io-console (0.9.4-java)
     jar-dependencies (0.6.2-java)
@@ -35,8 +35,8 @@ GEM
     parser (3.3.12.0)
       ast (~> 2.4.1)
       racc
-    polyrun (3.2.2)
-    polyrun (3.2.2-java)
+    polyrun (3.3.2)
+    polyrun (3.3.2-java)
     prism (1.9.0)
     pry (0.16.1)
       coderay (~> 1.1)
@@ -52,11 +52,11 @@ GEM
     racc (1.8.1-java)
     rainbow (3.1.1)
     rake (13.4.2)
-    rbs (4.3.0)
+    rbs (4.4.0)
       logger
       prism (>= 1.6.0)
       tsort
-    rbs (4.3.0-java)
+    rbs (4.4.0-java)
       jar-dependencies (>= 0.1.7)
       logger
       prism (>= 1.6.0)
@@ -64,7 +64,7 @@ GEM
     regexp_parser (2.13.1)
     reline (0.7.0)
       io-console (~> 0.5)
-    rexml (3.5.1)
+    rexml (3.5.3)
     rspec-core (3.13.7)
       rspec-support (~> 3.13.0)
     rspec-expectations (3.13.6)
@@ -133,7 +133,7 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    webmock (5.1.1)
+    webmock (6.0.0)
       addressable (>= 2.8.0)
       crack (>= 0.4.6)
       diff-lcs (>= 1.3, < 3)
@@ -161,7 +161,7 @@ DEPENDENCIES
   standard-performance (~> 1.8)
   standard-rspec (~> 0.3)
   timely-app!
-  webmock (~> 5)
+  webmock (~> 6)
 
 BUNDLED WITH
    2.7.2
